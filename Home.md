@@ -1,7 +1,7 @@
 # Objet de ce tuto
 manipuler git, github et jenkins
 
-## comment est organisé le repository ?
+## comment est organisé le repository ?* 
 
 ### le truc à savoir
    **installer nodejs**
@@ -9,4 +9,6 @@ manipuler git, github et jenkins
 
 
 ***
-test
+Règle:
+* maintenir le wiki
+
